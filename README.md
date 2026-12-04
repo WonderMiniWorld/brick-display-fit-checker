@@ -3,6 +3,8 @@
 Brick Display Fit Checker helps builders and collectors check whether
 a finished brick model will fit on a shelf, in a cabinet, or inside a display case.
 
+![Brick Display Fit Checker showing model dimensions and fit results](fit-checker-preview.jpg)
+
 ## How to measure
 
 1. Find the width, depth, and height of the finished model.
@@ -20,4 +22,4 @@ separately if the display case has a frame or doors.
 
 This project is maintained by [WonderMiniWorld](https://www.wonderminiworld.com/).
 
-![Brick Display Fit Checker showing model dimensions and fit results](fit-checker-preview.jpg)
+
