@@ -19,3 +19,5 @@ separately if the display case has a frame or doors.
 ## Project website
 
 This project is maintained by [WonderMiniWorld](https://www.wonderminiworld.com/).
+
+![Brick Display Fit Checker showing model dimensions and fit results](fit-checker-preview.jpg)
